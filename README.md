@@ -7,6 +7,7 @@ CoreELEC is a 'Just enough OS' Linux distribution for running the award-winning 
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to report issues and submit pull requests
 - [STANDARDS.md](STANDARDS.md) — coding standards for build scripts and package files
 - [packages/README.md](packages/README.md) — detailed guide to `package.mk` structure and variables
+- [AGENTS.md](AGENTS.md) and [docs/fire-cube/](docs/fire-cube/) — Fire TV Cube 2nd gen (`raven` / S922Z) build, freeze-wake, and fork status for AndroidCloned images
 
 **Issues & Support**
 
